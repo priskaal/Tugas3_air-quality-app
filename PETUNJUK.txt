@@ -1,0 +1,9 @@
+CARA PAKAI
+1. Buat project: flutter create air_quality_app  (lalu buka foldernya di VS Code)
+2. Di terminal: flutter pub add http shared_preferences
+3. Hapus folder lib lama, salin folder lib dari sini ke project.
+4. Hapus file test/widget_test.dart (merujuk ke kode counter bawaan, akan error).
+5. Android saja: tambahkan di android/app/src/main/AndroidManifest.xml
+   (di atas tag <application>):
+   <uses-permission android:name="android.permission.INTERNET"/>
+6. Pilih device Chrome di pojok kanan bawah VS Code, buka lib/main.dart, tekan F5.

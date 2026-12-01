@@ -1,0 +1,1 @@
+const String waqiToken = 'ISI_API_KEY_KAMU_DI_SINI';
